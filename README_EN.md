@@ -82,6 +82,7 @@ The following table displays the performance of models in the five-shot and zero
 | [KwaiYii-13B](https://github.com/kwai)                            |   46.54   |   69.22   |   64.49   |   65.09   |   63.10   |   61.73   |
 | [MiLM-6B](https://github.com/XiaoMi/MiLM-6B/)                     |   46.85   |   61.12   |   61.68   |   58.84   |   59.39   |   57.17   |
 | [MiLM-1.3B](https://github.com/XiaoMi/MiLM-6B/)                   |   35.59   |   49.58   |   49.03   |   47.56   |   48.17   |   45.39   |
+| trainTest01-0.5B                                                  |   26.21   |   25.30   |   25.42   |   24.35   |   25.55   |   25.36   |
 | Random                                                            |   25.00   |   25.00   |   25.00   |   25.00   |   25.00   |   25.00   |
 </details>
 
@@ -134,6 +135,7 @@ The following table displays the performance of models in the five-shot and zero
 | [KwaiYii-13B](https://github.com/kwai/KwaiYii)                    |   46.82   |   69.35   |   63.42   |   64.02   |   63.26   |   61.22   |
 | [MiLM-6B](https://github.com/XiaoMi/MiLM-6B/)                     |   48.88   |   63.49   |   66.20   |   62.14   |   62.07   |   60.37   |
 | [MiLM-1.3B](https://github.com/XiaoMi/MiLM-6B/)                   |   40.51   |   54.82   |   54.15   |   53.99   |   52.26   |   50.79   |
+| trainTest01-0.5B                                                  |   24.17   |   26.01   |   26.05   |   25.90   |   25.60   |   25.53   |
 | Random                                                            |   25.00   |   25.00   |   25.00   |   25.00   |   25.00   |   25.00   |
 </details>
 
